@@ -1,0 +1,11 @@
+.nav {
+  display: flex;
+  justify-content: space-between;
+  padding: 10px;
+  background: black;
+  color: white;
+}
+
+.nav-links button {
+  margin: 0 5px;
+}
